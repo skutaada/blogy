@@ -1,0 +1,9 @@
+<h1>All Posts</h1>
+
+<%= link_to "New post", new_post_path if authenticated? %>
+
+<% @posts.each do |post| %>
+  <div>
+    <%= link_to post.title, post %>
+  </div>
+<% end %>
